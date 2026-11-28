@@ -1,25 +1,11 @@
-# Variables de entorno
 .env
-
-# Entornos virtuales
-venv/
 .venv/
-env/
-
-# Archivos de Python
 __pycache__/
 *.py[cod]
-
-# Bases de datos
 *.db
 *.sqlite
 *.sqlite3
-
-# Archivos generados
 *.parquet
 *.pkl
 *.joblib
-
-# Archivos temporales
-.DS_Store
-Thumbs.db
+data/criptomonedas.json

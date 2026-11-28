@@ -1,0 +1,2 @@
+MAE,MSE,RMSE,R2,Mejores_parametros
+3037263521.2361097,4.534459315893723e+19,6733839406.97558,0.5772553673202936,"{'modelo__max_depth': None, 'modelo__min_samples_leaf': 2, 'modelo__n_estimators': 200}"
